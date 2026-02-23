@@ -1,0 +1,23 @@
+name: synced_data_table
+description: A lightweight, scroll-synced DataTable with fixed header and horizontal/vertical scrollbars.
+version: 0.1.0
+homepage: https://pub.dev/packages/synced_data_table
+repository: https://github.com/yourname/synced_data_table
+issue_tracker: https://github.com/yourname/synced_data_table/issues
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  linked_scroll_controller: ^0.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
