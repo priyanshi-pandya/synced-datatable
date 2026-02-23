@@ -137,12 +137,11 @@ class _SyncedDataTableState extends State<SyncedDataTable> {
         final colorScheme = theme.colorScheme;
 
         final headerBackground =
-            widget.headerColor ?? colorScheme.surfaceVariant;
-        final borderColor = widget.borderColor ?? colorScheme.outline;
+            widget.headerColor ?? colorScheme.surfaceContainerHighest;
         final dividerColor = widget.dividerColor ?? colorScheme.outlineVariant;
 
         final rowEven = widget.rowColorEven ?? colorScheme.surface;
-        final rowOdd = widget.rowColorOdd ?? colorScheme.surfaceVariant;
+        final rowOdd = widget.rowColorOdd ?? colorScheme.surfaceContainerHighest;
 
         final headerStyle = widget.headerTextStyle ??
             theme.textTheme.labelLarge?.copyWith(
@@ -176,7 +175,7 @@ class _SyncedDataTableState extends State<SyncedDataTable> {
                       dataRowMaxHeight: 0,
                       showCheckboxColumn: false,
                       headingRowColor:
-                          MaterialStateProperty.all(headerBackground),
+                          WidgetStateProperty.all(headerBackground),
                       headingTextStyle: headerStyle,
                       border: TableBorder(
                         borderRadius: const BorderRadius.only(
@@ -300,7 +299,7 @@ class _SyncedDataTableState extends State<SyncedDataTable> {
                               key: row.key,
                               onSelectChanged: row.onSelectChanged,
                               selected: row.selected,
-                              color: MaterialStateProperty.all(rowColor),
+                              color: WidgetStateProperty.all(rowColor),
                             );
                           }).toList(),
                         ),
