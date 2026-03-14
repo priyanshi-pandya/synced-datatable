@@ -1,9 +1,9 @@
 name: synced_data_table
 description: A lightweight, scroll-synced DataTable with fixed header and horizontal/vertical scrollbars.
-version: 0.1.0
-homepage: https://pub.dev/packages/synced_data_table
-repository: https://github.com/yourname/synced_data_table
-issue_tracker: https://github.com/yourname/synced_data_table/issues
+version: 0.1.2
+homepage: https://github.com/priyanshi-pandya/synced-datatable
+repository: https://github.com/priyanshi-pandya/synced-datatable
+issue_tracker: https://github.com/priyanshi-pandya/synced-datatable/issues
 
 environment:
   sdk: ">=2.17.0 <4.0.0"
